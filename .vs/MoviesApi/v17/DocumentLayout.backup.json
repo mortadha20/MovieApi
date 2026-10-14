@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mortadha\\source\\repos\\MoviesApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DC123D-D34B-4A7C-BB49-776F21081914}|MoviesApi\\MoviesApi.csproj|c:\\users\\mortadha\\source\\repos\\moviesapi\\moviesapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8DC123D-D34B-4A7C-BB49-776F21081914}|MoviesApi\\MoviesApi.csproj|solutionrelative:moviesapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DC123D-D34B-4A7C-BB49-776F21081914}|MoviesApi\\MoviesApi.csproj|c:\\users\\mortadha\\source\\repos\\moviesapi\\moviesapi\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8DC123D-D34B-4A7C-BB49-776F21081914}|MoviesApi\\MoviesApi.csproj|solutionrelative:moviesapi\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DC123D-D34B-4A7C-BB49-776F21081914}|MoviesApi\\MoviesApi.csproj|c:\\users\\mortadha\\source\\repos\\moviesapi\\moviesapi\\controllers\\genrescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8DC123D-D34B-4A7C-BB49-776F21081914}|MoviesApi\\MoviesApi.csproj|solutionrelative:moviesapi\\controllers\\genrescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mortadha\\source\\repos\\MoviesApi\\MoviesApi\\Program.cs",
+              "RelativeDocumentMoniker": "MoviesApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Mortadha\\source\\repos\\MoviesApi\\MoviesApi\\Program.cs",
+              "RelativeToolTip": "MoviesApi\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-14T12:39:56.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MoviesController.cs",
+              "DocumentMoniker": "C:\\Users\\Mortadha\\source\\repos\\MoviesApi\\MoviesApi\\Controllers\\MoviesController.cs",
+              "RelativeDocumentMoniker": "MoviesApi\\Controllers\\MoviesController.cs",
+              "ToolTip": "C:\\Users\\Mortadha\\source\\repos\\MoviesApi\\MoviesApi\\Controllers\\MoviesController.cs",
+              "RelativeToolTip": "MoviesApi\\Controllers\\MoviesController.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAkwHwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-14T12:39:07.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GenresController.cs",
+              "DocumentMoniker": "C:\\Users\\Mortadha\\source\\repos\\MoviesApi\\MoviesApi\\Controllers\\GenresController.cs",
+              "RelativeDocumentMoniker": "MoviesApi\\Controllers\\GenresController.cs",
+              "ToolTip": "C:\\Users\\Mortadha\\source\\repos\\MoviesApi\\MoviesApi\\Controllers\\GenresController.cs",
+              "RelativeToolTip": "MoviesApi\\Controllers\\GenresController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAkwDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-14T12:38:19.186Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
